@@ -1,0 +1,116 @@
+body {
+  background-color: rgb(187, 152, 230);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  text-align: center;
+  padding: 20px;
+}
+header h1 {
+  color:rgb(12, 12, 13);
+  margin-bottom: 10px;
+}
+nav {
+  margin: 15px 0;
+}
+nav a {
+  text-decoration: none;
+  margin: 0 12px;
+}
+.sub {
+  background-color: rgb(82, 50, 135);
+  color: rgb(234, 230, 231);
+  border: 8px;
+  padding: 8px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+
+}
+section {
+    text-align: center;
+    margin: auto;
+    width: fit-content;
+    background: rgb(250, 234, 244);
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(146, 48, 120, .1);
+    padding: 75px;
+}
+img {
+  border-radius: 12px;
+  border: 3px solid rgb(115, 67, 247);
+  margin-bottom: 12px;
+}
+.profile-links {
+  margin: 15px auto 0;
+}
+.profile-links a {
+  text-decoration: none;
+  margin: 0 11px;
+  color: rgb(14, 11, 179);
+  font-weight: bold;
+  font-size: 18px;
+}
+.skills-list, .projects-table {
+  margin: 0 auto;
+  width: 90%;
+  text-align: left;
+}
+.skills-list li {
+  margin: 7px 0;
+  font-size: 16px;
+  color: rgb(61, 5, 43);
+  background: #e4c5fa;
+  padding: 4px 9px;
+  border-radius: 5px;
+  display: inline-block;
+}
+table.projects-table {
+  border-collapse: collapse;
+  margin-top: 14px;
+  width: 100%;
+  background: #f8e8ff;
+}
+table.projects-table th, table.projects-table td {
+  border: 2px solid rgb(181, 49, 138);
+  padding: 8px 10px;
+  text-align: left;
+}
+table.projects-table th {
+  background: #d1b6ec;
+  color: rgb(14, 11, 179);
+}
+footer {
+  text-align: center;
+  background: #1f1f20;
+  padding: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight:normal;
+  position:bottom;
+  font-family: sans-serif;
+  
+}
+label {
+  font-weight: bold;
+  color: rgb(14, 11, 179);
+}
+input[type="text"], input[type="email"] {
+  padding: 6px;
+  border-radius: 4px;
+  border: 2px solid #b382c1;
+  margin: 7px 0;
+  width: 60%;
+}
+button[type="submit"] {
+  background-color: rgb(181, 49, 138);
+  color: white;
+  padding: 7px 19px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 13px;
+}
